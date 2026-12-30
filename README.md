@@ -1,0 +1,1 @@
+Packs thermal sensor icons referenced by a SQLite database path into an SVG sprite manifest and flushes line-buffered Prometheus metrics per packed symbol.
